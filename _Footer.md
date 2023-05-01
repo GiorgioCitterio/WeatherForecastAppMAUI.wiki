@@ -1,1 +1,1 @@
-`Weather forecast app MAUI` 💻📱- [Home](https://github.com/GiorgioCitterio/AppMeteoMAUI) - [Issue](https://github.com/GiorgioCitterio/AppMeteoMAUI/issue) - [Wiki](https://github.com/GiorgioCitterio/AppMeteoMAUI/wiki)
+`Weather forecast app MAUI` 💻📱- [Home](https://github.com/GiorgioCitterio/WeatherForecastAppMAUI) - [Issue](https://github.com/GiorgioCitterio/WeatherForecastAppMAUI/issue) - [Wiki](https://github.com/GiorgioCitterio/WeatherForecastAppMAUI/wiki)
